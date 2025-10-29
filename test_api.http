@@ -1,0 +1,11 @@
+### Get all items
+GET http://localhost:5000/api/items
+
+### Add a new item
+POST http://localhost:5000/api/items
+Content-Type: application/json
+
+{
+  "name": "Biryani",
+  "price": 150
+}
